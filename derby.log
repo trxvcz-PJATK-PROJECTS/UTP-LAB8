@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Jan 06 19:28:56 CET 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579): instance a816c00e-019b-9491-b5bb-00000e8f3288 
+on database directory /mnt/Nowy/intelij/UTP8_KP_S34754/travelDB with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@14dad5dc 
+Loaded from file:/mnt/Nowy/intelij/UTP8_KP_S34754/lib/derby.jar
+java.vendor=Oracle Corporation
+java.runtime.version=25.0.1+8-27
+user.dir=/mnt/Nowy/intelij/UTP8_KP_S34754
+os.name=Linux
+os.arch=amd64
+os.version=6.14.0-37-generic
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
